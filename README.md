@@ -1,1 +1,5 @@
 # Projeto-3-Comp-Graf
+
+## USE OS COMANDOS cd python e python projeto3.py para executar!!!
+
+## IGNORE OS ARQUIVOS COM OS NOMES DOS PROJETOS E TAREFAS USEI A MESMA PASTA DE PROJETO PARA TODOS ELES.
